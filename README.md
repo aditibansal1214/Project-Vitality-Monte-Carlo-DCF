@@ -36,3 +36,5 @@ shiny::runApp("app.R")
 ## 🛠️ Built With
 - R + Shiny
 - ggplot2 for visualization
+
+Linke to the simulation - https://aditibansal12.shinyapps.io/ProjectVitality/
